@@ -1,0 +1,1 @@
+Worm it's created by [GumpDev](https://gump.dev/#/) and use some repositories like [HikariCP](https://mvnrepository.com/artifact/com.zaxxer/HikariCP), [Mysql Connector Java](https://mvnrepository.com/artifact/mysql/mysql-connector-java) and [slf4j](https://mvnrepository.com/artifact/org.slf4j)
