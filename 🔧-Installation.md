@@ -7,7 +7,7 @@ First, add Worm's repository into `pom.xml`:
     ...
     <repository>
         <id>worm</id>
-        <url>https://repo.gump.dev/snapshots/</url>
+        <url>https://repo.gump.dev/releases</url>
     </repository>
 </repositories>
 ```
@@ -20,7 +20,7 @@ Then, add Worm's dependency too:
     <dependency>
         <groupId>dev.gump</groupId>
         <artifactId>worm</artifactId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -38,7 +38,7 @@ repositories {
     mavenCentral()
     maven {
         name = 'worm'
-        url = 'https://repo.gump.dev/snapshots/'
+        url = 'https://repo.gump.dev/releases/'
     }
 }
 ```
@@ -48,7 +48,7 @@ Then, add Worm's dependency too:
 ```
     dependencies {
         ...
-        compile 'dev.gump:worm:1.0-SNAPSHOT'
+        compile 'dev.gump:worm:1.0'
     }
 ```
 
